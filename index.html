@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Ko Ko ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Pyidaungsu","Noto Sans Myanmar",sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff9ecb,#ffd6e8);
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+text-align:center;
+color:white;
+padding:25px;
+max-width:700px;
+}
+
+h1{
+font-size:40px;
+margin-bottom:20px;
+}
+
+p{
+font-size:20px;
+line-height:1.8;
+display:none;
+}
+
+button{
+margin-top:30px;
+padding:15px 35px;
+font-size:18px;
+border:none;
+border-radius:40px;
+background:white;
+color:#ff4f8b;
+cursor:pointer;
+font-weight:bold;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+.heart{
+position:absolute;
+color:#ff2d75;
+font-size:20px;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-100vh);
+opacity:1;
+}
+100%{
+transform:translateY(100vh);
+opacity:0;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎂 မွေးနေ့ပျော်ရွှင်ပါစေ ကိုကို ❤️</h1>
+
+<button onclick="showMessage()">❤️ ကိုကို နှိပ်ကြည့်ပါ ❤️</button>
+
+<p id="msg">
+ဒီ Website လေးက ဈေးကြီးတဲ့လက်ဆောင်တော့ မဟုတ်ပါဘူး။<br><br>
+
+ဒါပေမယ့် ကိုကို့ကို ချစ်တဲ့ ဘေဘီရဲ့စိတ်ရင်းကို ထည့်ပြီး
+ကိုယ်တိုင်ဖန်တီးထားတဲ့ လက်ဆောင်လေးပါ။ ❤️<br><br>
+
+ကိုကိုနဲ့ တွေ့ဆုံခဲ့ရတဲ့နေ့ကစပြီး
+ဘေဘီရဲ့နေ့ရက်တွေက ပိုအဓိပ္ပာယ်ရှိလာခဲ့တယ်။<br><br>
+
+ပျော်ခဲ့တဲ့နေ့တွေရှိသလို
+ရန်ဖြစ်ခဲ့တဲ့နေ့တွေလည်း ရှိခဲ့တယ်။<br><br>
+
+ဒါပေမယ့် အဲဒီနေ့ရက်တွေတိုင်းက
+ဘေဘီအတွက် အဖိုးတန်တဲ့ အမှတ်တရတွေပါပဲ။ ❤️<br><br>
+
+ကိုကို အမြဲကျန်းမာပါစေ။<br>
+အိပ်မက်တွေအကုန် အကောင်အထည်ဖော်နိုင်ပါစေ။<br>
+ပျော်ရွှင်မှုတွေနဲ့ အမြဲပြည့်နေပါစေ။<br><br>
+
+ကိုကို့ဘေးမှာ
+ဘေဘီရှိနေနိုင်တဲ့ အချိန်တွေ
+အများကြီးရှိပါစေလို့ မျှော်လင့်ပါတယ်။ ❤️<br><br>
+
+<b style="font-size:30px">
+ဘေဘီချစ်တယ် ❤️
+</b>
+
+</p>
+
+</div>
+
+<script>
+
+function showMessage(){
+document.getElementById("msg").style.display="block";
+}
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.classList.add("heart");
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(15+Math.random()*30)+"px";
+
+heart.style.animationDuration=(3+Math.random()*5)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},8000);
+
+}
+
+setInterval(createHeart,200);
+
+</script>
+
+</body>
+</html>
